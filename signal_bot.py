@@ -50,10 +50,10 @@ OPTIMIZED_RESULTS_DIR = SCRIPT_DIR / "optimized_results"
 MODELS_LIVE_DIR = SCRIPT_DIR / "models_live"
 TEMP_DATA_DIR = MODELS_LIVE_DIR / "_temp_train"
 
-OANDA_TOKEN = os.environ.get("OANDA_TOKEN", "")
-OANDA_BASE_URL = os.environ.get("OANDA_BASE_URL", "").rstrip("/")
-TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
-TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "")
+OANDA_TOKEN = os.environ.get("OANDA_TOKEN", "37ee33b35f88e073a08d533849f7a24b-524c89ef15f36cfe532f0918a6aee4c2")
+OANDA_BASE_URL = os.environ.get("OANDA_BASE_URL", "https://api-fxpractice.oanda.com/v3").rstrip("/")
+TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "7887167602:AAEmpIny8aLfno4D-LbmEaP4hAjENKDdaoA")
+TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "5244655536")
 
 SIGNAL_COOLDOWN_SECONDS = 3600  # 60 minutes between signals per pair
 LOOP_INTERVAL_SECONDS = 300     # Check every 5 minutes
